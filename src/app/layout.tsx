@@ -18,13 +18,7 @@ const instrumentSerif = Instrument_Serif({
   display: "swap",
 });
 
-/**
- * Public origin of this site, used as `metadataBase` so canonical / Open Graph
- * URLs resolve absolutely. Must be the public domain (NEXT_PUBLIC_*, no secret).
- */
-const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
-).replace(/\/+$/, "");
+
 
 const SITE_NAME = "ADAGIO";
 const SITE_TITLE = "مجله آداجیو | مقالات موسیقی، مد و فرهنگ پاپ";
@@ -32,7 +26,6 @@ const SITE_DESCRIPTION =
   "مجله آداجیو؛ مجموعه‌ای از مقالات درباره موسیقی، هنرمندان، فرهنگ پاپ، استایل و داستان پشت محصولات آداجیو.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
   // Default for every route; the blog page and each article override it.
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,

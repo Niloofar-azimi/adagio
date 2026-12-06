@@ -29,7 +29,7 @@ export class PostNotFoundError extends Error {
 }
 
 function getAppBaseUrl(): string {
-  const base = process.env.APP_BASE_URL;
+  const base = process.env.APP_BASE_URL ??  "http://localhost:3000"
   if (!base) {
     throw new Error(
       "APP_BASE_URL is not configured. Set it in .env (see .env.example).",
